@@ -1,0 +1,42 @@
+/* Bundled Figtree, for the font list preview (only bold is bundled; it stands in for all weights) */
+@font-face { font-family: "Figtree"; src: url("fonts/figtree-latin-700.woff2") format("woff2"); }
+@font-face {
+  font-family: "Figtree";
+  src: url("fonts/figtree-latin-ext-700.woff2") format("woff2");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+
+* { box-sizing: border-box; }
+body {
+  width: 260px;
+  margin: 0;
+  padding: 14px 16px 16px;
+  background: #212121;
+  color: #fff;
+  font: 13px Roboto, Arial, sans-serif;
+  accent-color: #fff;
+}
+h1 { font-size: 15px; font-weight: 700; margin: 0 0 14px; }
+label { display: flex; justify-content: space-between; margin: 0 0 6px; color: #aaa; }
+output { color: #fff; font-variant-numeric: tabular-nums; }
+input[type="range"] { width: 100%; margin: 0 0 16px; }
+select {
+  width: 100%;
+  margin: 0 0 16px;
+  padding: 6px 8px;
+  background: #303030;
+  color: #fff;
+  border: 1px solid #444;
+  border-radius: 6px;
+  font-size: 14px;
+}
+button {
+  float: right;
+  padding: 6px 14px;
+  background: transparent;
+  color: #fff;
+  border: 1px solid #555;
+  border-radius: 16px;
+  cursor: pointer;
+}
+button:hover { background: #333; }

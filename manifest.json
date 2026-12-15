@@ -1,0 +1,41 @@
+{
+  "manifest_version": 3,
+  "name": "YTM Synced Lyrics",
+  "version": "0.1.1",
+  "description": "Spotify-style time-synced lyrics for YouTube Music.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Lyrics settings"
+  },
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://lrclib.net/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://music.youtube.com/*"
+      ],
+      "js": [
+        "settings.js",
+        "lrc.js",
+        "content.js"
+      ],
+      "css": [
+        "styles.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["fonts/*.woff2"],
+      "matches": ["https://music.youtube.com/*"]
+    }
+  ]
+}
